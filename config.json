@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "tokenpalculate",
+        "uuid": 29944152,
+        "checksum": "2gmobu"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "production"
+    }
+}
